@@ -1,0 +1,6 @@
+{
+  "name": "Workday Screen to Skills Extractor",
+  "description": "Analyzes screen share workday recordings (no audio) with intelligent keyframe deduplication to generate standardized, token-optimized SKILL.md procedural workflow guides.",
+  "requestFramePermissions": ["display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
